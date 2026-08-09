@@ -3,6 +3,7 @@
 ![Batch Script](https://img.shields.io/badge/script-batch-blue.svg)
 ![Platform](https://img.shields.io/badge/platform-Windows-0078D4.svg)
 ![Unicode](https://img.shields.io/badge/unicode-supported-brightgreen.svg)
+![License](https://img.shields.io/badge/RaneKun-Open--Use--License-yellow.svg)
 
 A simple but powerful Windows batch script that removes trailing spaces from filenames. Handles Unicode characters, special symbols, and files with exclamation marks - no software installation required!
 
